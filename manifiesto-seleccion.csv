@@ -1,0 +1,139 @@
+id,ejercicio,sin_id,pose_elegida,cambiada
+elevacion-de-piernas-tumbado,Elevaciones de piernas tumbado,no,2,sí
+elevaciones-laterales,Elevaciones laterales con mancuernas,no,3,no
+zancadas-mancuernas,Zancadas frontales con mancuernas,no,3,no
+fondos-en-paralelas,Fondos en paralelas,no,3,no
+curl-de-biceps-mancuernas,Curl de bíceps con mancuernas,no,2,sí
+remo-con-barra,Remo inclinado con barra,no,3,no
+press-militar,Press militar de pie con barra,no,3,no
+dominadas,Dominadas,no,3,no
+peso-muerto,Peso muerto convencional con barra,no,1,sí
+press-de-banca,Press de banca plano con barra,no,3,no
+press-inclinado-mancuernas,Press de banca inclinado con mancuernas,no,3,no
+pec-deck,Aperturas en máquina Peck Deck,no,1,sí
+cruce-de-poleas,Cruce de poleas altas,no,2,sí
+press-inclinado,Press de banca inclinado con barra,no,3,no
+press-de-banca-mancuernas,Press de banca plano con mancuernas,no,3,no
+aperturas,Aperturas planas con mancuernas,no,3,no
+aperturas-inclinadas,Aperturas inclinadas con mancuernas,no,3,no
+press-de-pecho-en-maquina,Press de pecho en máquina sentado,no,3,no
+press-declinado-barra,Press de banca declinado con barra,no,3,no
+press-declinado-mancuernas,Press de banca declinado con mancuernas,no,3,no
+remo-supino-con-barra,Remo supino con barra,no,2,sí
+remo-en-t,Remo en T,no,3,no
+jalon-al-pecho-agarre-cerrado,Jalón al pecho agarre cerrado (triángulo neutro),no,1,sí
+jalon-al-pecho,Jalón al pecho (agarre ancho),no,1,sí
+jalon-agarre-cerrado-supino,Jalón agarre cerrado con barra (vista trasera),no,2,sí
+jalon-con-cuerda,Jalón al pecho con cuerda,no,1,sí
+remo-en-maquina,Remo en máquina (apoyo de pecho),no,3,no
+remo-con-mancuerna-a-una-mano,Remo con mancuerna a una mano,no,3,no
+flexiones,Flexiones,no,3,no
+dominadas-supinas,Dominadas supinas,no,3,no
+pullover-polea,Jalón dorsal con brazos rectos en polea,no,2,sí
+remo-inclinado-con-mancuernas,Remo inclinado con mancuernas,no,3,no
+pullover,Pullover con mancuerna en banco,no,3,no
+pullover-barra,Pullover con barra tumbado,no,3,no
+peso-muerto-sumo,Peso muerto sumo con barra,no,1,sí
+peso-muerto-con-barra-hexagonal,Peso muerto con barra hexagonal,no,1,sí
+peso-muerto-mancuernas,Peso muerto con mancuernas,no,3,no
+encogimientos-barra,Encogimientos de hombros con barra,no,3,no
+encogimientos-mancuernas,Encogimientos de hombros con mancuernas,no,3,no
+press-militar-mancuernas,Press de hombros sentado con mancuernas,no,1,sí
+elevaciones-frontales,Elevaciones frontales con mancuernas,no,3,no
+pajaro-polea,Cruces inversos en polea alta,no,2,sí
+press-militar-multipower,Press de hombros sentado en Máquina Smith,no,3,no
+remo-al-menton-barra,Remo alto al mentón con barra,no,3,no
+pajaro,Elevaciones posteriores inclinado (pájaro),no,2,sí
+elevaciones-laterales-polea,Elevación lateral con cable a una mano,no,3,no
+press-militar-de-pie-mancuernas,Press militar de pie con mancuernas,no,2,sí
+press-militar-maquina,Press de hombros en máquina sentado,no,1,sí
+elevaciones-frontales-polea,Elevaciones frontales con cable a una mano,no,3,no
+elevaciones-frontales-barra,Elevaciones frontales con barra,no,2,sí
+press-militar-sentado-barra,Press militar sentado con barra,no,3,no
+elevacion-frontal-alterna-agarre-neutro,Elevación frontal alterna agarre neutro,no,3,no
+elevacion-frontal-polea-agarre-neutro,Elevación frontal a un brazo en polea baja agarre neutro,no,3,no
+elevacion-frontal-mancuerna-dos-manos,Elevación frontal con mancuerna a dos manos,no,3,no
+curl-de-biceps-barra,Curl de bíceps de pie con barra recta,no,2,sí
+curl-martillo-polea,Curl de bíceps en polea baja con cuerda,no,3,no
+curl-de-biceps-barra-ez,Curl de bíceps con barra EZ,no,3,no
+curl-predicador,Curl de predicador en banco Scott con barra EZ,no,3,no
+curl-martillo,Curl alterno de martillo con mancuernas,no,3,no
+curl-inclinado,Curl inclinado con mancuernas en banco,no,3,no
+curl-concentrado,Curl concentrado con mancuerna sentado,no,3,no
+curl-polea-baja-una-mano,Curl de cable en polea baja a una mano,no,3,no
+curl-de-biceps-polea,Curl de cable con barra recta en polea baja,no,3,no
+curl-polea-alta,Curl de bíceps en polea alta de pie,no,3,no
+curl-de-muneca-barra,Curl de muñeca con barra sentado,no,1,sí
+extension-de-muneca-barra,Extensión de muñeca con barra sentado,no,1,sí
+curl-agarre-invertido-barra,Curl de bíceps con barra agarre invertido,no,1,sí
+press-frances,Extensión de tríceps tumbado,no,3,no
+extension-de-triceps-en-polea,Extensión de tríceps en polea alta con barra recta,no,2,sí
+extension-de-triceps-con-cuerda,Extensión de tríceps en polea alta con cuerda,no,3,no
+extension-de-triceps-tras-nuca,Extensión de tríceps con mancuerna por encima de la cabeza,no,1,sí
+press-de-banca-agarre-cerrado,Press de banca con agarre cerrado,no,3,no
+patada-de-triceps,Patadas traseras de tríceps con mancuerna,no,3,no
+extension-triceps-polea-agarre-inverso,Extensión de tríceps en polea agarre inverso,no,2,sí
+extension-de-triceps-a-una-mano,Extensión de tríceps con cable a una mano,no,2,sí
+extension-triceps-cable-una-mano-supino,Extensión de tríceps con cable a una mano supino,no,3,no
+press-frances-mancuernas,Extensión de tríceps tumbado con mancuernas,no,2,sí
+press-frances-sentado-barra,Press francés sentado con barra,no,3,no
+fondos-en-silla,Fondos de tríceps en banco,no,3,no
+crunch,Crunch abdominal en el suelo,no,2,sí
+crunch-bicicleta,Crunch oblicuo,no,2,sí
+crunch-maquina,Abdominales en máquina sentado,no,3,no
+crunch-polea,Abdominales con cuerda en polea alta,no,3,no
+plancha,Plancha abdominal frontal,no,3,no
+encogimientos-rodillas-al-pecho-sentado,Encogimientos de rodillas al pecho sentado,no,3,no
+abdominales-brazos-estirados-atras,Abdominales con brazos estirados atrás,no,4,sí
+plancha-con-flexion,Plancha con flexión,no,2,sí
+sentadilla,Sentadilla trasera con barra,no,3,no
+prensa,Prensa de piernas inclinada 45°,no,3,no
+extension-de-cuadriceps,Extensión de cuádriceps en máquina,no,3,no
+curl-femoral-tumbado,Curl femoral tumbado en máquina,no,3,no
+sentadilla-hack,Sentadilla Hack en máquina,no,3,no
+extension-de-cuadriceps-a-una-pierna,Extensión de pierna a una pierna,no,3,no
+sentadilla-bulgara-barra,Sentadilla búlgara con barra,no,3,no
+sentadilla-balon-medicinal,Sentadilla con balón medicinal,no,2,sí
+sentadilla-con-peso-corporal,Sentadilla con peso corporal,no,3,no
+burpees,Burpee,no,4,sí
+salto-rodillas-al-pecho,Salto con rodillas al pecho (tuck jump),no,3,no
+sentadilla-goblet,Sentadilla goblet con mancuerna,no,3,no
+peso-muerto-rumano,Peso muerto rumano con barra,no,3,no
+peso-muerto-rumano-mancuernas,Peso muerto rumano con mancuernas,no,3,no
+sentadilla-frontal,Sentadilla frontal con barra,no,3,no
+sentadilla-bulgara,Sentadilla búlgara con propio peso,no,3,no
+sentadilla-con-goma,Sentadilla con minibanda elástica,no,3,no
+sentadilla-con-salto,Sentadilla con salto,no,1,sí
+sentadilla-isometrica-en-pared,Sentadilla isométrica apoyado en pared,no,3,no
+peso-muerto-balon-medicinal,Peso muerto con balón medicinal,no,1,sí
+peso-muerto-rumano-a-una-pierna-mancuerna,Peso muerto a una pierna,no,3,no
+sentadilla-sumo-kettlebell,Sentadilla sumo con kettlebell,no,3,no
+buenos-dias-barra,Buenos días con barra,no,3,no
+puente-de-gluteo,Puente de glúteo en el suelo,no,3,no
+puente-de-gluteo-a-una-pierna,Puente de glúteo a una pierna,no,3,no
+puente-de-gluteo-con-minibanda,Puente de glúteo con banda elástica,no,3,no
+caminata-de-pato,Caminata de pato,no,2,sí
+bird-dog,Superman alterno en cuadrupedia,no,2,sí
+groiners,Groiners,no,2,sí
+hidrantes-cuadrupedia,Hidrantes en cuadrupedia,no,3,no
+hip-thrust-multipower,Hip thrust en Máquina Smith,no,3,no
+hip-thrust,Hip thrust con barra libre,no,3,no
+abduccion-sentada-con-minibanda,Abducciones de cadera sentado con banda,no,3,no
+abduccion-en-maquina,Abducción de cadera en máquina,no,1,sí
+abduccion-en-polea-de-pie,Abducción de cadera de pie con polea baja,no,2,sí
+puente-rana,Elevaciones de glúteo en posición de rana,no,3,no
+puente-rana-multipower,Elevaciones cortas en rana en Máquina Smith,no,3,no
+almeja-con-minibanda,Almejas laterales con banda,no,3,no
+abduccion-tumbada-de-lado,Elevación de pierna acostado de lado,no,3,no
+curl-femoral-ghd,Curl femoral en máquina GHD,no,3,no
+subida-al-cajon-mancuernas,Subidas al cajón con mancuernas,no,2,sí
+paseo-lateral-con-minibanda,Caminata lateral con minibanda,no,2,sí
+rodillas-arriba,Elevaciones de rodillas alternas en el sitio,no,2,sí
+kettlebell-swing,Balanceo con pesa rusa,no,1,sí
+patada-de-gluteo-en-polea,Patada de glúteo en polea baja,no,3,no
+patada-de-gluteo-a-cuatro-patas,Patadas de burro en cuadrupedia,no,3,no
+elevaciones-cadera-plancha-lateral,Elevaciones de cadera acostado lateralmente,no,3,no
+sentadilla-profunda-estiramiento,Sentadilla profunda con estiramiento / posturas funcionales,no,3,no
+gemelos-sentado,Elevación de gemelos sentado en máquina,no,3,no
+gemelos-de-pie,Elevación de gemelos de pie en máquina,no,3,no
+curl-femoral-sentado,Curl femoral sentado en máquina,no,3 (corregida: rodillo detrás de los talones),sí
